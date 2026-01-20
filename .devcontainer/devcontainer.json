@@ -1,0 +1,29 @@
+{
+	"name": "v522",
+	"image": "my-esp-idf-v5.2.2-adf-v2.x:latest",
+	"customizations": {
+	  "vscode": {
+		"settings": {
+		  "terminal.integrated.defaultProfile.linux": "bash",
+		  "idf.espIdfPath": "/opt/esp/idf",
+		  "idf.toolsPath": "/opt/esp",
+		  "idf.gitPath": "/usr/bin/git"
+		},
+		"extensions": [
+		  "espressif.esp-idf-extension",
+		  "espressif.esp-idf-web",
+		  "ms-vscode.cpptools",
+		  "ms-vscode.cpptools-extension-pack",
+		  "twxs.cmake",
+		  "ms-azuretools.vscode-docker",
+		  "mhutchie.git-graph",
+		  "Alibaba-Cloud.tongyi-lingma",
+		  "mechatroner.rainbow-csv"
+		]
+	  }
+	},
+	"runArgs": [
+	  "--privileged",
+	  "--device=/dev/ttyUSB0:/dev/ttyUSB0"
+	]
+  }
